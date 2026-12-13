@@ -1,2 +1,53 @@
-# beyond-the-blue
-A real-time interactive 3D summer journey across the ocean, built with Three.js and WebGL.
+# Beyond the Blue ｜ 向着更远的地方
+
+> 我不需要抵达某个地方，我希望旅途本身就足够美好。
+
+一个以海上列车与盛夏旅行为主题的实时交互式 3D 网页艺术作品。
+
+灵感来自ヨルシカ的《老人と海》。
+
+## 🌊 在线体验
+
+[点击开启盛夏之旅](https://yuanty344-bit.github.io/beyond-the-blue/)
+
+## ✨ 作品特色
+
+- 实时动态海洋与水面倒影
+- 盛夏积云与远方群岛
+- 复古海上列车与车厢内景
+- 随风摇曳的野花与飞翔的海鸥
+- 电影式自动运镜
+- 实时合成的环境音效
+- 单文件运行，支持离线体验
+
+## 🎮 操作指南
+
+| 快捷键 | 功能 |
+| --- | --- |
+| 1 | 跟随列车 |
+| 2 | 车厢视角 |
+| 3 | 电影运镜 |
+| 4 | 自由探索 |
+| M | 环境音 |
+| F | 全屏 |
+| H | 隐藏界面 |
+| P | 保存照片 |
+| R | 重置镜头 |
+| Space | 暂停或继续 |
+| WASD | 自由移动 |
+| Q / E | 下降或上升 |
+
+## 🛠 技术栈
+
+- Three.js
+- WebGL
+- GLSL
+- JavaScript
+- Web Audio API
+- HTML5 / CSS3
+
+## 💙 推荐体验
+
+开启电影运镜、环境音和全屏模式，隐藏操作界面。
+
+享受一段没有终点的盛夏旅程。
