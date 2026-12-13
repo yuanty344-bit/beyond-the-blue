@@ -1,5 +1,7 @@
 # Beyond the Blue ｜ 向着更远的地方
 
+![Beyond the Blue](./preview.png)
+
 > 我不需要抵达某个地方，我希望旅途本身就足够美好。
 
 一个以海上列车与盛夏旅行为主题的实时交互式 3D 网页艺术作品。
